@@ -5,6 +5,7 @@
     var h = a.getAttribute('href') || '';
     if (h.indexOf('mailto:') === 0) return 'click-email';
     if (/aditya-soni-cv\.pdf$/.test(h)) return 'download-cv';
+    if (/calendar\.google\.com$/.test(a.hostname) && /appointments/.test(a.pathname)) return 'book-call';
     if (a.hostname === location.hostname) return null;
     if (/linkedin\.com$/.test(a.hostname)) return 'click-linkedin';
     if (/github\.com$/.test(a.hostname)) return 'click-github' + (a.pathname.length > 12 ? a.pathname.replace(/\/$/, '') : '');

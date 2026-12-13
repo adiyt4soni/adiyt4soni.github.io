@@ -17,8 +17,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="static/site.css?v=5108b473">
+<link rel="stylesheet" href="static/site.css?v=7077dea9">
 
+<script>if(window.matchMedia&&matchMedia('(prefers-reduced-motion: no-preference)').matches&&'IntersectionObserver' in window)document.documentElement.classList.add('motion')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -39,11 +40,14 @@
 <p>I spent five years in operations, finance and growth at 64Facets, where I automated much of a CRM migration with AI. I graduated in Economics and Accounting from UC Santa Barbara in 2026. I'm based in London and have the right to work in the UK, so no sponsorship is required.</p></div>
       <p class="hero-actions">
         <a class="btn" href="#work">See the work</a>
-        <a class="btn btn-quiet" href="about/#contact">Contact</a>
+        <a class="btn btn-quiet" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0u8bQZPLYpgXu96xwbrI4NGFyj1lrWS9TXZQ3C_pJc-gpQrzm24Oo-Rg1nnZDPYx8r1HrcO9Yf" rel="noopener">Book a call</a>
         <a class="btn btn-quiet" href="static/aditya-soni-cv.pdf" download>Download CV</a>
       </p>
     </div>
-    <div class="hero-shots"><img class="shot shot-0" src="static/img/argus-v1-web.jpg" alt="Argus research terminal web app with blurred figures" width="1920" height="1230"><img class="shot shot-1" src="static/img/tau-dashboard.jpg" alt="Tau dashboard with recovery, strain and sleep rings" width="1920" height="1326"><img class="shot shot-2" src="static/img/job-board.jpg" alt="Application board with every name and figure blurred" width="1920" height="1248"></div>
+    <div class="hero-media">
+      <div class="hero-shots" tabindex="0" aria-label="Pictures of my Mac apps; swipe or use the arrows"><figure class="shot shot-0"><img src="static/img/dashboards-mac-app.jpg" alt="The Dashboards Mac app on its Today board, with every task blurred" width="1920" height="1247"><figcaption class="shot-l">Dashboards Mac app</figcaption></figure><figure class="shot shot-1"><img src="static/img/argus-mac-app.jpg" alt="The Argus Mac app, with figures and tickers blurred" width="1920" height="1243"><figcaption class="shot-l">Argus Mac app</figcaption></figure><figure class="shot shot-2"><img src="static/img/tau-mac-app.jpg" alt="The Tau Mac app with its recovery, strain, sleep and stress rings" width="1920" height="1242"><figcaption class="shot-l">Tau Mac app</figcaption></figure></div>
+      <div class="shots-ctl" hidden><button type="button" class="shots-prev" aria-label="Previous picture">&larr;</button><span class="shots-dots"></span><button type="button" class="shots-next" aria-label="Next picture">&rarr;</button></div>
+    </div>
   </div>
   <ul class="proof-strip"><li><a href="work/job-search-system/#what"><span class="proof-n">470,000+</span><span class="proof-l">job postings screened by my agents, Sep to Oct 2026</span></a></li><li><a href="work/job-search-system/#now"><span class="proof-n">490</span><span class="proof-l">automated tests on my own system, all passing</span></a></li><li><a href="work/vex/#checked"><span class="proof-n">94</span><span class="proof-l">completed second-model code reviews in one week</span></a></li><li><a href="skills/#automations"><span class="proof-n">180+</span><span class="proof-l">recorded runs of my scheduled automations</span></a></li></ul>
 </section>
@@ -57,14 +61,14 @@
   
 <article class="feature">
   <div class="feature-text">
-    <p class="eyebrow">Agent workflow <span class="chip chip-status" data-status="LIVE">In use</span></p>
+    <p class="eyebrow"><span class="feat-n" aria-hidden="true">01</span>Agent workflow <span class="chip chip-status" data-status="LIVE">In use</span></p>
     <h3><a href="work/job-search-system/">Job-search and LinkedIn outreach system</a></h3>
     <p class="lede">I run my own job search as one system. It screens about 460 company job boards against rules I wrote, builds a tested CV for each role that passes, and runs LinkedIn outreach for the same roles automatically.</p>
     <ul class="proof"><li>One sweep on 20 Oct 2026 took in 25,037 postings and sent 4 on for an AI to read in full. Written rules filtered out the rest</li><li>After a separate-session audit showed the rules lived only in prompts, I had them rebuilt as code, now covered by 490 automated tests</li><li>Roles that pass feed the outreach half: over 1,000 people tracked in outreach so far, with every note checked by a script and approved by me before it sends</li></ul>
     <p class="role"><strong>My part:</strong> I wrote the rules, asked for the audit and decided what changed. Nothing is submitted until I say 'apply'. Claude Code wrote the tools, and Codex wrote and reviewed some of the prompts.</p>
     <p class="more-row"><a class="more-btn" href="work/job-search-system/">Read the full project<span class="vh">: Job-search and LinkedIn outreach system</span> <span class="arr" aria-hidden="true">→</span></a></p>
   </div>
-  <div class="feature-media"><figure class="fig"><svg viewBox="0 0 480 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="dj-t dj-d" style="max-width:520px;margin:0 auto">
+  <div class="feature-media"><figure class="fig fig-diagram has-steps"><div class="dg-svg"><svg viewBox="0 0 480 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="dj-t dj-d" style="max-width:520px;margin:0 auto">
   <title id="dj-t">Job-search system: how a role moves through it</title>
   <desc id="dj-d">Six stages in order: discover roles from company job boards; screen them with written rules and then an AI score; build a tailored CV and letter; test the CV for parsing, coverage and honesty; a pre-submit gate checks duplicates and banned content and freezes the files; I approve before anything is submitted. Approval points are marked.</desc>
   <defs><marker id="dj-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="dg-arrow" d="M0 0L10 5L0 10z"/></marker></defs>
@@ -102,29 +106,29 @@
     <text class="dg-human" x="356" y="499" style="font-size:13px">MY APPROVAL</text>
   </g>
 </svg>
-<figcaption>How a role moves through the system. The dashed stage stops the run if any check fails, and submission waits for my 'apply'.</figcaption></figure></div>
+</div><ol class="dg-steps"><li><span class="dg-step-t">1  Discover</span><span class="dg-step-sub">Company job boards and searches</span></li><li><span class="dg-step-t">2  Screen</span><span class="dg-step-sub">Written rules first, then an AI score</span><span class="dg-step-tag">RULES I WROTE</span></li><li><span class="dg-step-t">3  Build</span><span class="dg-step-sub">Tailored CV and letter from a fact bank</span></li><li><span class="dg-step-t">4  Test</span><span class="dg-step-sub">Parsing, coverage and honesty checks</span></li><li class="dg-gate"><span class="dg-step-t">5  Pre-submit gate</span><span class="dg-step-sub">Duplicates, banned content, file hashes</span><span class="dg-step-tag">STOPS ON FAIL</span></li><li><span class="dg-step-t">6  Submit</span><span class="dg-step-sub">Only when I say so</span><span class="dg-step-tag">MY APPROVAL</span></li></ol><figcaption>How a role moves through the system. The dashed stage stops the run if any check fails, and submission waits for my 'apply'.</figcaption></figure></div>
 </article>
 <article class="feature">
   <div class="feature-text">
-    <p class="eyebrow">Research system <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
+    <p class="eyebrow"><span class="feat-n" aria-hidden="true">02</span>Research system <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
     <h3><a href="work/argus/">Argus 2.0</a></h3>
     <p class="lede">A research tool that tests whether an investment idea beats doing nothing, with rules written before each test and rejections logged as results. Simulated trading only.</p>
     <ul class="proof"><li>Rebuilding the stock universe as it stood on each date turned an earlier +168% backtest into +34.5%, against +108% for simply holding the index</li><li>7 rules rejected on criteria written in advance, and the first rule not promoted</li><li>The save command refuses an AI-written company note that contains a number or date not in the stored data</li></ul>
     <p class="role"><strong>My part:</strong> I set the objective and the bar, decided what to test and when to stop, and chose between fixes when problems surfaced. Claude Code built the engine and ran the tests, and Codex wrote the build specification.</p>
     <p class="more-row"><a class="more-btn" href="work/argus/">Read the full project<span class="vh">: Argus 2.0</span> <span class="arr" aria-hidden="true">→</span></a></p>
   </div>
-  <div class="feature-media"><figure class="fig"><a class="fig-zoom" href="static/img/argus-v1-web-4k.jpg" title="Open the full-size image"><img src="static/img/argus-v1-web.jpg" alt="The Argus research terminal running in dark mode: a sidebar of workspace, markets and intelligence sections; overview panels for account value and realised profit and loss, an attention rail with warnings, and committee opportunities. All figures and tickers are blurred." width="1920" height="1230" loading="lazy"></a><figcaption>The Argus web app, built for the first version and now running on Argus 2.0's data, 20 Oct 2026. It's my own account, so every figure, ticker and message is blurred.</figcaption></figure></div>
+  <div class="feature-media"><figure class="fig"><a class="fig-zoom" href="static/img/argus-mac-app-4k.jpg" title="Open the full-size image"><img src="static/img/argus-mac-app.jpg" alt="The Argus Mac app: a dark window with a sidebar including Start Here and Check an Idea, on its AI analysis page, with the account value, ticker filter and company table blurred." width="1920" height="1243" loading="lazy"></a><figcaption>The Argus Mac app on 13 Dec 2026, captured from the running app. The account value, the ticker filter and the company table are blurred.</figcaption></figure></div>
 </article>
 <article class="feature">
   <div class="feature-text">
-    <p class="eyebrow">Local AI assistant <span class="chip chip-status" data-status="IN_TESTING">In testing</span></p>
+    <p class="eyebrow"><span class="feat-n" aria-hidden="true">03</span>Local AI assistant <span class="chip chip-status" data-status="IN_TESTING">In testing</span></p>
     <h3><a href="work/vex/">Vex</a></h3>
     <p class="lede">A personal AI chief of staff on a local model. It briefs me, talks, drafts replies and acts on my Mac, and what it may do is decided in code. Parts of it are already in my daily use, and I'm testing the rest.</p>
     <ul class="proof"><li>Codex flagged problems in 71 of 94 completed reviews in one week, counting re-reviews of fixes</li><li>The first review found that Claude's permission tests passed even with the permission gate switched off</li><li>A model comparison with pass marks written down beforehand ended with 'no model passes both gates; no switch'</li></ul>
     <p class="role"><strong>My part:</strong> I own the charter and the safety rules, set what gets built first, accept or veto risk, and decide every merge. Claude Code wrote nearly all the code. Codex wrote an independent first version and runs the reviews.</p>
     <p class="more-row"><a class="more-btn" href="work/vex/">Read the full project<span class="vh">: Vex</span> <span class="arr" aria-hidden="true">→</span></a></p>
   </div>
-  <div class="feature-media"><figure class="fig"><svg viewBox="0 0 480 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="rv-t rv-d" style="max-width:520px;margin:0 auto">
+  <div class="feature-media"><figure class="fig fig-diagram has-steps"><div class="dg-svg"><svg viewBox="0 0 480 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="rv-t rv-d" style="max-width:520px;margin:0 auto">
   <title id="rv-t">The Claude and Codex review loop on Vex</title>
   <desc id="rv-d">Claude Code writes the change on a branch and pins the commit with a written review request. Codex reviews it read-only and tries to break it. A script records the review and checks Codex's own session file. Each finding becomes a failing test, then a fix, then a narrower re-review of the new commit. I decide whether it merges.</desc>
   <defs><marker id="rv-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="dg-arrow" d="M0 0L10 5L0 10z"/></marker></defs>
@@ -139,18 +143,18 @@
   <text class="dg-human" x="372" y="262" style="font-size:12px">REPEAT</text><text class="dg-human" x="372" y="278" style="font-size:12px">UNTIL</text><text class="dg-human" x="372" y="294" style="font-size:12px">CLEAN</text>
   <text class="dg-human" x="356" y="499" style="font-size:13px">MY CALL</text>
 </svg>
-<figcaption>The review loop used on Vex changes from 13 to 19 Oct. From 20 Oct I switched to one review campaign at the end of the build. Codex can read but never edit.</figcaption></figure></div>
+</div><ol class="dg-steps"><li><span class="dg-step-t">1  Claude Code writes</span><span class="dg-step-sub">Change on a branch, commit pinned</span></li><li><span class="dg-step-t">2  Codex attacks it</span><span class="dg-step-sub">Read-only, briefed to break claims</span></li><li><span class="dg-step-t">3  Record is checked</span><span class="dg-step-sub">Script verifies Codex&#x27;s own session</span><span class="dg-step-tag">REPEAT</span></li><li><span class="dg-step-t">4  Failing test first</span><span class="dg-step-sub">Each finding reproduced, then fixed</span><span class="dg-step-tag">UNTIL</span><span class="dg-step-tag">CLEAN</span></li><li><span class="dg-step-t">5  Narrower re-review</span><span class="dg-step-sub">Pinned to the new commit</span></li><li><span class="dg-step-t">6  Merge or not</span><span class="dg-step-sub">Nothing merges without my yes</span><span class="dg-step-tag">MY CALL</span></li></ol><figcaption>The review loop used on Vex changes from 13 to 19 Oct. From 20 Oct I switched to one review campaign at the end of the build. Codex can read but never edit.</figcaption></figure></div>
 </article>
 <article class="feature">
   <div class="feature-text">
-    <p class="eyebrow">Workplace AI <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
+    <p class="eyebrow"><span class="feat-n" aria-hidden="true">04</span>Workplace AI <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
     <h3><a href="work/64facets-crm/">CRM migration and AI adoption at 64Facets</a></h3>
     <p class="lede">A 900-piece CRM migration that would have taken months by hand, mostly automated with a local model so sensitive data stayed off the cloud, followed by AI-assisted steps across four business processes.</p>
     <ul class="proof"><li>Replaced manual entry that had been taking 3 to 4 hours a day</li><li>A locally run 70-billion-parameter model did most of the entry, so sensitive data stayed off the cloud</li><li>AI-assisted steps introduced across four business processes; the CEO agreed they saved time</li></ul>
     <p class="role"><strong>My part:</strong> I spotted the problem, made the business case to the CEO, chose the approach, checked the output, and taught colleagues. Claude and Codex helped build the automation.</p>
     <p class="more-row"><a class="more-btn" href="work/64facets-crm/">Read the full project<span class="vh">: CRM migration and AI adoption at 64Facets</span> <span class="arr" aria-hidden="true">→</span></a></p>
   </div>
-  <div class="feature-media"><figure class="fig"><svg viewBox="0 0 480 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="crm-t crm-d" style="max-width:520px;margin:0 auto">
+  <div class="feature-media"><figure class="fig fig-diagram has-steps"><div class="dg-svg"><svg viewBox="0 0 480 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="crm-t crm-d" style="max-width:520px;margin:0 auto">
   <title id="crm-t">The 64Facets CRM migration, step by step</title>
   <desc id="crm-d">Six steps: flag that re-entering 900 pieces by hand would take months; weigh a local model against the cloud for privacy and cost; pilot and spot-check early output by hand; automate pulling, cleaning and entering the data with a local model; check the results against the old system; then bring AI-assisted steps to colleagues one process at a time.</desc>
   <defs><marker id="crm-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="dg-arrow" d="M0 0L10 5L0 10z"/></marker></defs>
@@ -165,27 +169,27 @@
   <text class="dg-human" x="356" y="229" style="font-size:13px">HUMAN CHECK</text>
   <text class="dg-human" x="356" y="409" style="font-size:13px">HUMAN CHECK</text>
 </svg>
-<figcaption>How the migration ran. Output was checked by hand before it was trusted, and again against the old system.</figcaption></figure></div>
+</div><ol class="dg-steps"><li><span class="dg-step-t">1  Flag the problem</span><span class="dg-step-sub">900 pieces by hand = months</span><span class="dg-step-tag">TOLD THE CEO</span></li><li><span class="dg-step-t">2  Choose the approach</span><span class="dg-step-sub">Local model vs cloud: privacy, cost</span></li><li><span class="dg-step-t">3  Pilot and spot-check</span><span class="dg-step-sub">Early output checked by hand</span><span class="dg-step-tag">HUMAN CHECK</span></li><li><span class="dg-step-t">4  Automate the entry</span><span class="dg-step-sub">Pull, clean, reformat, enter</span></li><li><span class="dg-step-t">5  Check against the old system</span><span class="dg-step-sub">Before trusting the new records</span><span class="dg-step-tag">HUMAN CHECK</span></li><li><span class="dg-step-t">6  Roll out to the team</span><span class="dg-step-sub">One process at a time</span></li></ol><figcaption>How the migration ran. Output was checked by hand before it was trusted, and again against the old system.</figcaption></figure></div>
 </article>
 <article class="feature">
   <div class="feature-text">
-    <p class="eyebrow">Personal data analytics <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
+    <p class="eyebrow"><span class="feat-n" aria-hidden="true">05</span>Personal data analytics <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
     <h3><a href="work/tau/">Tau</a></h3>
     <p class="lede">Personal analytics over my WHOOP data: a scheduled pull, 23 validation checks on every rebuild, and only patterns that survive a check for chance.</p>
     <ul class="proof"><li>Checking real data against a frozen reference caught a unit bug and a 12.5-hour timezone error that a synthetic test had missed</li><li>0 of 25 tested habits held up after a check for chance, and the app says so instead of offering tips</li><li>The forecast is graded against a naive baseline and labels its own confidence</li></ul>
     <p class="role"><strong>My part:</strong> I set the rules (no medical advice, nothing leaves the folder, check the output not the code), made the product calls and pushed back on the interface. Claude Code wrote and rebuilt the code and found both data bugs.</p>
     <p class="more-row"><a class="more-btn" href="work/tau/">Read the full project<span class="vh">: Tau</span> <span class="arr" aria-hidden="true">→</span></a></p>
   </div>
-  <div class="feature-media"><figure class="fig"><a class="fig-zoom" href="static/img/tau-dashboard-4k.jpg" title="Open the full-size image"><img src="static/img/tau-dashboard.jpg" alt="Tau dashboard in dark mode: a greeting, two reminder cards about training and weight logging, a daily streak panel, and three rings for recovery (68%), strain (11.2) and sleep (82%) with their sub-metrics." width="1920" height="1326" loading="lazy"></a><figcaption>My real Tau dashboard, 20 Oct 2026, captured from the local app. Two cards with medical details were hidden, and my reminders, streak and logging line are blurred. The metric rings are untouched.</figcaption></figure></div>
+  <div class="feature-media"><figure class="fig"><a class="fig-zoom" href="static/img/tau-mac-app-4k.jpg" title="Open the full-size image"><img src="static/img/tau-mac-app.jpg" alt="The Tau Mac app: a light glass-style window with a sidebar of sections and a dashboard showing recovery, strain, sleep and stress rings, with two reminder panels blurred." width="1920" height="1242" loading="lazy"></a><figcaption>The Tau Mac app on 13 Dec 2026, captured from the running app. My reminders and today's plan are blurred; the rings are untouched.</figcaption></figure></div>
 </article>
 </section>
 
 <section class="wrap section" aria-labelledby="roles-h">
   <div class="section-head">
-    <h2 id="roles-h">Where I fit</h2>
-    <p class="muted">I'm applying for AI automation, AI operations, AI business analyst and AI enablement roles. Here's where my work already covers each one.</p>
+    <h2 id="roles-h">What my work covers</h2>
+    <p class="muted">Four kinds of work my projects already cover, with the evidence for each.</p>
   </div>
-  <div class="roles"><article class="role-card"><h3>AI automation</h3><p class="role-need">Finds the manual work worth automating and builds workflows that run reliably.</p><ul><li>A <a href="work/job-search-system/">job-search system</a> that has screened over 470,000 job postings, with written rules applied before an AI reads any</li><li>A <a href="work/64facets-crm/">CRM migration</a> at 64Facets automated with a local model</li><li><a href="skills/#automations">Scheduled automations</a> with their run records shown</li></ul></article><article class="role-card"><h3>AI operations</h3><p class="role-need">Keeps AI systems running safely: controls, monitoring, incidents and cost.</p><ul><li>A pre-submit gate and hash-checked records added after an <a href="work/job-search-system/#caught">audit</a> found the rules were prompt-only</li><li><a href="work/vex/#how">Permissions enforced in code</a> and a privacy leak in a cross-model setup found and closed</li><li>Cheaper models for narrow checks and a weekly read-only scorecard of the whole system</li></ul></article><article class="role-card"><h3>AI business analyst</h3><p class="role-need">Turns a business problem into requirements, data and an honest evaluation.</p><ul><li>Mapped four business processes before bringing in AI (<a href="work/64facets-crm/#how">64Facets</a>)</li><li>Written rulebooks and test contracts before any build (<a href="work/argus/#how">Argus</a>)</li><li>Evaluations against baselines, with nulls reported (<a href="work/job-search-system/#checked">job search</a>, <a href="work/tau/#checked">Tau</a>)</li></ul></article><article class="role-card"><h3>AI enablement</h3><p class="role-need">Helps a team adopt AI safely and actually use it day to day.</p><ul><li>Quick-start guides, small-group teaching and data rules for colleagues (<a href="work/64facets-crm/#how">64Facets</a>)</li><li>24 of my own workflows published for reuse (<a href="skills/">skills library</a>)</li><li>My working method written up step by step (<a href="how-i-work/">How I work</a>)</li></ul></article></div>
+  <div class="roles"><article class="role-card"><h3>Automating manual work</h3><p class="role-need">Finds the manual work worth automating and builds workflows that run reliably.</p><ul><li>A <a href="work/job-search-system/">job-search system</a> that has screened over 470,000 job postings, with written rules applied before an AI reads any</li><li>A <a href="work/64facets-crm/">CRM migration</a> at 64Facets automated with a local model</li><li><a href="skills/#automations">Scheduled automations</a> with their run records shown</li></ul></article><article class="role-card"><h3>Running AI safely</h3><p class="role-need">Keeps AI systems running safely: controls, monitoring, incidents and cost.</p><ul><li>A pre-submit gate and hash-checked records added after an <a href="work/job-search-system/#caught">audit</a> found the rules were prompt-only</li><li><a href="work/vex/#how">Permissions enforced in code</a> and a privacy leak in a cross-model setup found and closed</li><li>Cheaper models for narrow checks and a weekly read-only scorecard of the whole system</li></ul></article><article class="role-card"><h3>Business analysis</h3><p class="role-need">Turns a business problem into requirements, data and an honest evaluation.</p><ul><li>Mapped four business processes before bringing in AI (<a href="work/64facets-crm/#how">64Facets</a>)</li><li>Written rulebooks and test contracts before any build (<a href="work/argus/#how">Argus</a>)</li><li>Evaluations against baselines, with nulls reported (<a href="work/job-search-system/#checked">job search</a>, <a href="work/tau/#checked">Tau</a>)</li></ul></article><article class="role-card"><h3>Helping teams adopt AI</h3><p class="role-need">Helps a team adopt AI safely and actually use it day to day.</p><ul><li>Quick-start guides, small-group teaching and data rules for colleagues (<a href="work/64facets-crm/#how">64Facets</a>)</li><li>24 of my own workflows published for reuse (<a href="skills/">skills library</a>)</li><li>My working method written up step by step (<a href="how-i-work/">How I work</a>)</li></ul></article></div>
 </section>
 
 <section class="wrap section" aria-labelledby="more-h">
@@ -193,7 +197,7 @@
     <h2 id="more-h">More projects</h2>
     <p class="muted">Shorter write-ups of other things I've built.</p>
   </div>
-  <ul class="more-cases"><li><a href="work/homepage-design/"><span class="mc-kind">AI-built website</span><span class="mc-name">Homepage for my mom&#x27;s music</span></a></li><li><a href="work/london-rental-search/"><span class="mc-kind">Agent workflow</span><span class="mc-name">London rental search</span></a></li><li><a href="work/ai-sales-development-plan/"><span class="mc-kind">Interview task</span><span class="mc-name">AI plan for a sales-development team</span></a></li><li><a href="work/context-map/"><span class="mc-kind">Knowledge workflow</span><span class="mc-name">Context map (&#x27;brain&#x27;)</span></a></li></ul>
+  <ul class="more-cases"><li><a href="work/homepage-design/"><span class="mc-kind">AI-built website</span><span class="mc-name">Homepage for my mom&#x27;s music</span><span class="mc-arr" aria-hidden="true">→</span></a></li><li><a href="work/london-rental-search/"><span class="mc-kind">Agent workflow</span><span class="mc-name">London rental search</span><span class="mc-arr" aria-hidden="true">→</span></a></li><li><a href="work/ai-sales-development-plan/"><span class="mc-kind">Interview task</span><span class="mc-name">AI plan for a sales-development team</span><span class="mc-arr" aria-hidden="true">→</span></a></li><li><a href="work/context-map/"><span class="mc-kind">Knowledge workflow</span><span class="mc-name">Context map (&#x27;brain&#x27;)</span><span class="mc-arr" aria-hidden="true">→</span></a></li></ul>
 </section>
 
 <section class="wrap section" aria-labelledby="method-h">
@@ -218,15 +222,29 @@
   </div>
 </section>
 
+<section class="wrap contact-band" aria-labelledby="talk-h">
+  <div class="contact-inner">
+    <h2 id="talk-h">Let's talk</h2>
+    <p>If my work looks useful to your team, I'd like to hear from you. Pick a time for a 30-minute video call, or email me or message me on LinkedIn.</p>
+    <p class="contact-actions">
+      <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0u8bQZPLYpgXu96xwbrI4NGFyj1lrWS9TXZQ3C_pJc-gpQrzm24Oo-Rg1nnZDPYx8r1HrcO9Yf" rel="noopener">Book a 30-minute call</a>
+      <a class="btn btn-quiet" href="mailto:adityasoni2002@gmail.com">Email me</a>
+      <a class="btn btn-quiet" href="https://www.linkedin.com/in/adity4-soni" rel="noopener">LinkedIn</a>
+      <a class="btn btn-quiet" href="static/aditya-soni-cv.pdf" download>Download CV</a>
+    </p>
+  </div>
+</section>
+
 </main>
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <p><a href="mailto:adityasoni2002@gmail.com">adityasoni2002@gmail.com</a> · <a href="https://www.linkedin.com/in/adity4-soni" rel="me noopener">linkedin.com/in/adity4-soni</a> · <a href="https://github.com/adiyt4soni" rel="me noopener">github.com/adiyt4soni</a></p>
+    <p><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0u8bQZPLYpgXu96xwbrI4NGFyj1lrWS9TXZQ3C_pJc-gpQrzm24Oo-Rg1nnZDPYx8r1HrcO9Yf" rel="me noopener">Book a 30-minute call</a> · <a href="mailto:adityasoni2002@gmail.com">adityasoni2002@gmail.com</a> · <a href="https://www.linkedin.com/in/adity4-soni" rel="me noopener">linkedin.com/in/adity4-soni</a> · <a href="https://github.com/adiyt4soni" rel="me noopener">github.com/adiyt4soni</a></p>
     <p class="muted">Built with Claude Code and Codex from verified project records. Static site with no cookies; visits are counted anonymously. Last updated 2026-12-13.</p>
   </div>
 </footer>
-
-<script src="static/clicks.js?v=35b8cfaf" defer></script>
+<script src="static/shots.js?v=576f8390" defer></script>
+<script src="static/motion.js?v=576f8390" defer></script>
+<script src="static/clicks.js?v=576f8390" defer></script>
 <script data-goatcounter="https://adiyt4soni.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
