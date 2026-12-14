@@ -500,3 +500,11 @@ li + li { margin-top: var(--space-1); }
 .more-cases a:hover .mc-arr, .more-cases a:focus-visible .mc-arr { transform: translate(4px, -50%); }
 .mc-name { color: var(--ink); }
 .more-cases a:hover .mc-name { color: var(--accent); }
+/* phones: long project pages fold after the first three sections (toc.js adds .cs-fold) */
+.cs-fold .cs-section.folded > :not(h2) { display: none; }
+.cs-fold .cs-section.folded { padding-bottom: 0; }
+.fold-btn { all: unset; display: flex; width: 100%; justify-content: space-between; align-items: center; gap: 1rem; cursor: pointer; }
+.fold-btn::after { content: "+"; font: 400 1.6rem/1 var(--font-sans); color: var(--accent); transition: transform 0.25s var(--ease-out, ease); }
+.fold-btn[aria-expanded="true"]::after { transform: rotate(45deg); }
+.fold-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+.cs-fold .cs-section.folded h2 { border-bottom: 1px solid var(--line); padding-bottom: 0.75rem; margin-bottom: 0.25rem; }
