@@ -37,11 +37,55 @@
   <form class="filters" role="search" aria-label="Filter the archive" data-enhance hidden>
     <div class="field"><label for="q">Search</label><input id="q" type="search" autocomplete="off" placeholder="e.g. evaluation, Codex, WHOOP"></div>
     <div class="field"><label for="cat">Category</label><select id="cat"><option value="">All</option><option value="Agent workflow">Agent workflow</option><option value="Automation">Automation</option><option value="Data analytics">Data analytics</option><option value="Evaluation">Evaluation</option><option value="Integration">Integration</option><option value="Knowledge workflow">Knowledge workflow</option><option value="Learning">Learning</option><option value="Local AI">Local AI</option><option value="Multi-model">Multi-model</option><option value="Personal assistant">Personal assistant</option><option value="Research method">Research method</option><option value="Research system">Research system</option><option value="Skills">Skills</option><option value="Website">Website</option><option value="Workplace AI">Workplace AI</option></select></div>
-    <div class="field"><label for="st">Status</label><select id="st"><option value="">All</option><option value="LIVE">In use</option><option value="WORKING_LOCAL">Working locally</option><option value="IN_TESTING">In testing</option><option value="PROTOTYPE">Prototype</option><option value="ARCHIVED">Archived</option><option value="DISCONTINUED">Stopped</option></select></div>
+    <div class="field"><label for="st">Status</label><select id="st"><option value="">All</option><option value="LIVE">In use</option><option value="WORKING_LOCAL">Working locally</option><option value="PROTOTYPE">Prototype</option><option value="ARCHIVED">Archived</option><option value="DISCONTINUED">Stopped</option></select></div>
     <div class="field field-reset"><button type="reset">Reset</button></div>
   </form>
-  <p class="count muted" aria-live="polite" data-count>31 entries</p>
-  <ol class="entries" data-list><li class="entry" data-category="Automation" data-status="LIVE">
+  <p class="count muted" aria-live="polite" data-count>39 entries</p>
+  <ol class="entries" data-list><li class="entry" data-category="Agent workflow" data-status="LIVE">
+  <p class="entry-meta"><time datetime="2026-12-29">May to Dec 2026</time> · Agent workflow <span class="chip chip-status" data-status="LIVE">In use</span></p>
+  <h2>Job-search and LinkedIn outreach system</h2>
+  <p>Rules-first screening of about 500 job boards, tested CV builds and a pre-submit gate, all rebuilt after a separate-session audit. Roles that pass feed automated LinkedIn outreach to over 1,000 people so far. <a href="../work/job-search-system/">Project</a></p>
+</li><li class="entry" data-category="Agent workflow" data-status="LIVE">
+  <p class="entry-meta"><time datetime="2026-12-29">Dec 2026</time> · Agent workflow <span class="chip chip-status" data-status="LIVE">In use</span></p>
+  <h2>One rulebook for many AI sessions</h2>
+  <p>One approved rules file for Claude, Codex and ChatGPT, one job per session, and a second skeptical read before anything risky. <a href="../work/running-ai-sessions/">Project</a></p>
+</li><li class="entry" data-category="Personal assistant" data-status="LIVE">
+  <p class="entry-meta"><time datetime="2026-12-29">Sep 2026 to now</time> · Personal assistant <span class="chip chip-status" data-status="LIVE">In use</span></p>
+  <h2>Vex</h2>
+  <p>My personal AI chief of staff. I use it every day to control my Mac. Voice, memory, morning briefing, web search, email after one yes, and working in apps and websites. Claude is the main AI, with a local model as backup. 17,110 tests passed in the latest complete run, with 2 known failures. <a href="../work/vex/">Project</a></p>
+</li><li class="entry" data-category="Personal assistant" data-status="LIVE">
+  <p class="entry-meta"><time datetime="2026-12-28">Oct to Dec 2026</time> · Personal assistant <span class="chip chip-status" data-status="LIVE">In use</span></p>
+  <h2>Vex voice</h2>
+  <p>Listening and speaking both run on the laptop. The first voices were slow or robotic, so I set a 2-second limit and picked the voice by ear. In testing, the chosen one started in about a third of a second. The first wake word worked 3 times out of 5 and was replaced by phrases that worked 8 out of 8.</p>
+</li><li class="entry" data-category="Research system" data-status="WORKING_LOCAL">
+  <p class="entry-meta"><time datetime="2026-12-25">Sep to Dec 2026</time> · Research system <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
+  <h2>Argus 2.0</h2>
+  <p>Paper-trading research with pre-written test contracts, point-in-time data, baselines and logged rejections. <a href="../work/argus/">Project</a></p>
+</li><li class="entry" data-category="Automation" data-status="LIVE">
+  <p class="entry-meta"><time datetime="2026-12-25">Sep 2026 to now</time> · Automation <span class="chip chip-status" data-status="LIVE">In use</span></p>
+  <h2>Argus paper-trading fleet</h2>
+  <p>20 candidate rules run forward in 29 simulated accounts (the rest are controls), each with a double-cost twin, against 200 coin-flip traders per group. Every decision is hash-chained. At the first review, on data to 24 Dec, none of the six rules due met every pass mark.</p>
+</li><li class="entry" data-category="Agent workflow" data-status="LIVE">
+  <p class="entry-meta"><time datetime="2026-12-14">Dec 2026</time> · Agent workflow <span class="chip chip-status" data-status="LIVE">In use</span></p>
+  <h2>A writing guide in my own voice</h2>
+  <p>A skill that makes AI drafts sound like me. Built from about 2,700 of my own messages, then corrected after I said eight drafts back out loud. Each pattern is marked as seen often, seen a few times or a guess. <a href="../work/running-ai-sessions/#how">Project</a></p>
+</li><li class="entry" data-category="Automation" data-status="LIVE">
+  <p class="entry-meta"><time datetime="2026-12-13">Dec 2026</time> · Automation <span class="chip chip-status" data-status="LIVE">In use</span></p>
+  <h2>Phone versions of my apps</h2>
+  <p>Dashboards, Argus and Tau as Home Screen apps on my iPhone, with layouts made for a small screen. Dashboards and Tau keep a saved copy for when the Mac is asleep. Argus needs its Mac app open. <a href="../work/tau/#now">Project</a></p>
+</li><li class="entry" data-category="Automation" data-status="ARCHIVED">
+  <p class="entry-meta"><time datetime="2026-12-13">Dec 2026</time> · Automation <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
+  <h2>Safe clean-up of an AI&#x27;s memory</h2>
+  <p>Removed 202 out-of-date notes with no undo available. Each was fingerprinted, checked again right before removal and logged. A second skeptical reader overturned 10 of 36 first verdicts. <a href="../work/running-ai-sessions/#checked">Project</a></p>
+</li><li class="entry" data-category="Data analytics" data-status="WORKING_LOCAL">
+  <p class="entry-meta"><time datetime="2026-12-13">Aug to Dec 2026</time> · Data analytics <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
+  <h2>Tau</h2>
+  <p>Personal wearable analytics with a 23-check validation harness, corrected statistics and a baseline-graded forecast. <a href="../work/tau/">Project</a></p>
+</li><li class="entry" data-category="Evaluation" data-status="ARCHIVED">
+  <p class="entry-meta"><time datetime="2026-12-11">Dec 2026</time> · Evaluation <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
+  <h2>CV method, blind test</h2>
+  <p>Compared a new way of writing CVs and cover letters with the old one, blind. No difference for CVs (6 against 6). The new letters were picked as more human 12 times out of 12. <a href="../work/running-ai-sessions/#checked">Project</a></p>
+</li><li class="entry" data-category="Automation" data-status="LIVE">
   <p class="entry-meta"><time datetime="2026-11-25">Nov 2026</time> · Automation <span class="chip chip-status" data-status="LIVE">In use</span></p>
   <h2>Native Mac apps for my dashboards</h2>
   <p>Tau, Argus and my job boards each open as a small native Mac app, written in Swift and built without Xcode, that shows the local page in a window and reloads when the data changes, so none of them lives in a browser tab. <a href="../work/tau/#now">Project</a></p>
@@ -53,42 +97,26 @@
   <p class="entry-meta"><time datetime="2026-10-30">Oct 2026</time> · Agent workflow <span class="chip chip-status" data-status="LIVE">In use</span></p>
   <h2>Interview-prep system</h2>
   <p>For each interview: a dossier on the interviewer's public professional work, a one-page prep note, and a Google Doc of likely questions and answers. The method is public here; the contents stay private. <a href="../work/job-search-system/#what">Project</a></p>
-</li><li class="entry" data-category="Agent workflow" data-status="LIVE">
-  <p class="entry-meta"><time datetime="2026-10-20">May to Oct 2026</time> · Agent workflow <span class="chip chip-status" data-status="LIVE">In use</span></p>
-  <h2>Job-search and LinkedIn outreach system</h2>
-  <p>Rules-first screening of about 460 job boards, tested CV builds and a pre-submit gate, all rebuilt after a separate-session audit. Roles that pass feed automated LinkedIn outreach to over 1,000 people so far. <a href="../work/job-search-system/">Project</a></p>
-</li><li class="entry" data-category="Data analytics" data-status="WORKING_LOCAL">
-  <p class="entry-meta"><time datetime="2026-10-20">Aug to Oct 2026</time> · Data analytics <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
-  <h2>Tau</h2>
-  <p>Personal wearable analytics with a 23-check validation harness, corrected statistics and a baseline-graded forecast. <a href="../work/tau/">Project</a></p>
+</li><li class="entry" data-category="Research method" data-status="ARCHIVED">
+  <p class="entry-meta"><time datetime="2026-10-30">Oct 2026</time> · Research method <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
+  <h2>Audit of my AI&#x27;s mistakes</h2>
+  <p>Read all 323 past sessions and estimated that I'd corrected the AI roughly 390 times in 2,338 messages. A second pass on the audit itself corrected four of its numbers. It also attacked my job system's brand-new safety check in 12 ways, and 10 got through, so nobody could call it finished. <a href="../work/running-ai-sessions/#caught">Project</a></p>
 </li><li class="entry" data-category="Automation" data-status="LIVE">
   <p class="entry-meta"><time datetime="2026-10-20">Sep to Oct 2026</time> · Automation <span class="chip chip-status" data-status="LIVE">In use</span></p>
   <h2>Scheduled automation fleet</h2>
-  <p>19 scheduled tasks across job search, Argus and Tau, with 184 recorded runs by 20 Oct. Every failure so far was a usage-limit stop. I track what is configured and what has actually run separately. <a href="../skills/#automations">Run evidence</a></p>
-</li><li class="entry" data-category="Research system" data-status="WORKING_LOCAL">
-  <p class="entry-meta"><time datetime="2026-10-20">Sep to Oct 2026</time> · Research system <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
-  <h2>Argus 2.0</h2>
-  <p>Paper-trading research with pre-written test contracts, point-in-time data, baselines and logged rejections. <a href="../work/argus/">Project</a></p>
-</li><li class="entry" data-category="Automation" data-status="IN_TESTING">
-  <p class="entry-meta"><time datetime="2026-10-20">Sep 2026 to now</time> · Automation <span class="chip chip-status" data-status="IN_TESTING">In testing</span></p>
-  <h2>Argus paper-trading fleet</h2>
-  <p>20 candidate rules run forward in 29 simulated accounts (the rest are controls), each with a double-cost twin, against 200 coin-flip traders per group. Every decision is hash-chained. No result is claimed before the December review.</p>
-</li><li class="entry" data-category="Personal assistant" data-status="IN_TESTING">
-  <p class="entry-meta"><time datetime="2026-10-20">Sep 2026 to now</time> · Personal assistant <span class="chip chip-status" data-status="IN_TESTING">In testing</span></p>
-  <h2>Vex</h2>
-  <p>A personal AI chief of staff on a local model. Most of it is built (briefing, chat, voice, Mac actions, Google read and drafts, notes search, memory). Parts are in my daily use; the rest is in testing. Permissions are enforced in code, and changes are reviewed by a second model. <a href="../work/vex/">Project</a></p>
+  <p>19 scheduled tasks across job search, Argus and Tau, with 184 recorded runs by 20 Oct. Runs have failed on usage limits, slow downloads and the Mac being asleep. I track what is configured and what has actually run separately. <a href="../skills/#automations">Run evidence</a></p>
 </li><li class="entry" data-category="Agent workflow" data-status="ARCHIVED">
   <p class="entry-meta"><time datetime="2026-10-20">Oct 2026</time> · Agent workflow <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
   <h2>AI plan for a sales-development team (interview task)</h2>
-  <p>Two working demos with automatic checks, a pre-registered backtest reported as inconclusive, and a 14-lens sceptical audit of the pack. Company unnamed. <a href="../work/ai-sales-development-plan/">Project</a></p>
+  <p>Two working demos with automatic checks, a pre-registered backtest reported as inconclusive, and a 14-lens skeptical audit of the pack. Company unnamed. <a href="../work/ai-sales-development-plan/">Project</a></p>
 </li><li class="entry" data-category="Multi-model" data-status="LIVE">
   <p class="entry-meta"><time datetime="2026-10-19">Sep to Oct 2026</time> · Multi-model <span class="chip chip-status" data-status="LIVE">In use</span></p>
   <h2>Claude and Codex review loop</h2>
-  <p>Codex reviewed Claude Code's changes read-only against pinned commits, and a script verifies each review's own session record. 129 review records from 13 to 19 Oct, 94 completed. Since 20 Oct, reviews run as one campaign at the end of the build. <a href="../work/vex/#checked">How it works</a></p>
-</li><li class="entry" data-category="Personal assistant" data-status="IN_TESTING">
-  <p class="entry-meta"><time datetime="2026-10-19">Oct 2026</time> · Personal assistant <span class="chip chip-status" data-status="IN_TESTING">In testing</span></p>
-  <h2>Vex voice</h2>
-  <p>On-device speech recognition and a local voice in a sandboxed process; cloud speech recognition ruled out. Built and part of the release candidate.</p>
+  <p>Codex reviewed Claude Code's changes read-only against pinned commits, and a script verifies each review's own session record. 129 review records from 13 to 19 Oct, 94 completed. Since then, most reviews come from a separate Claude session. <a href="../work/vex/#checked">How it works</a></p>
+</li><li class="entry" data-category="Evaluation" data-status="ARCHIVED">
+  <p class="entry-meta"><time datetime="2026-10-19">Oct 2026</time> · Evaluation <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
+  <h2>Build or reuse: testing a ready-made assistant</h2>
+  <p>I asked why Vex shouldn't just be built on an existing open-source assistant. Claude tested one in a sealed sandbox with made-up data and pass marks written first. In 8 scripted cases it reported truthfully 6 times and twice said a task was done when it wasn't, so Vex stayed its own build. <a href="../work/vex/">Project</a></p>
 </li><li class="entry" data-category="Integration" data-status="WORKING_LOCAL">
   <p class="entry-meta"><time datetime="2026-10-18">Oct 2026</time> · Integration <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
   <h2>Tau read-only tool server</h2>
@@ -101,6 +129,10 @@
   <p class="entry-meta"><time datetime="2026-10-18">Jul to Oct 2026</time> · Multi-model <span class="chip chip-status" data-status="LIVE">In use</span></p>
   <h2>Cross-model handoff packets</h2>
   <p>Self-contained packets that let Codex, ChatGPT or Gemini pick up a task cold: research handoffs, mock-interview partners, reviews. Codex wrote several master prompts that Claude then ran. <a href="https://github.com/adiyt4soni/cross-model-handoff">Skill on GitHub</a></p>
+</li><li class="entry" data-category="Research method" data-status="ARCHIVED">
+  <p class="entry-meta"><time datetime="2026-10-18">Oct 2026</time> · Research method <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
+  <h2>Safety review of third-party AI add-ons</h2>
+  <p>Reviewed 61 plugins holding 698 skills, and read the scripts of four that run code on their own. For a shortlist of 30 skills, a separate skeptical reader opened the actual files instead of trusting descriptions. One tool the AI had recommended was dropped after a security report.</p>
 </li><li class="entry" data-category="Agent workflow" data-status="ARCHIVED">
   <p class="entry-meta"><time datetime="2026-10-15">Oct 2026</time> · Agent workflow <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
   <h2>London rental search</h2>
@@ -116,7 +148,7 @@
 </li><li class="entry" data-category="Evaluation" data-status="ARCHIVED">
   <p class="entry-meta"><time datetime="2026-10-13">Oct 2026</time> · Evaluation <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
   <h2>Local model bake-off</h2>
-  <p>Nine pass criteria fixed before results, five configurations, two rounds run forward and reversed, and a no-model baseline. No candidate passed both quality and memory, so the current model stayed. Codex recomputed every verdict from the raw data.</p>
+  <p>Nine pass criteria fixed before results, five configurations, two rounds run forward and reversed, and a no-model baseline. No candidate passed both quality and memory, so the current model stayed. Codex recomputed every verdict from the raw data. In December Claude became the main AI, with the local model as backup.</p>
 </li><li class="entry" data-category="Research method" data-status="WORKING_LOCAL">
   <p class="entry-meta"><time datetime="2026-10-12">Oct 2026</time> · Research method <span class="chip chip-status" data-status="WORKING_LOCAL">Working locally</span></p>
   <h2>Area comparison from public data</h2>
@@ -151,8 +183,8 @@
   <p>A one-page website I built for my mom, a singer and performer, directed through ten versions with Claude in a single day. Not launched. <a href="../work/homepage-design/">Project</a></p>
 </li><li class="entry" data-category="Automation" data-status="ARCHIVED">
   <p class="entry-meta"><time datetime="2026-08-23">Aug 2026</time> · Automation <span class="chip chip-status" data-status="ARCHIVED">Archived</span></p>
-  <h2>File organisation run</h2>
-  <p>AI-run organisation of Downloads, Desktop and Documents (400 moves), with a written plan, a move-only rule, a manifest logged before every move, checksum checks and undo scripts. Zero deletions.</p>
+  <h2>File organization run</h2>
+  <p>AI-run organization of Downloads, Desktop and Documents (400 moves), with a written plan, a move-only rule, a manifest logged before every move, checksum checks and undo scripts. Zero deletions.</p>
 </li><li class="entry" data-category="Research system" data-status="DISCONTINUED">
   <p class="entry-meta"><time datetime="2026-07-23">Mid-2026</time> · Research system <span class="chip chip-status" data-status="DISCONTINUED">Stopped</span></p>
   <h2>Argus (first version)</h2>
@@ -172,7 +204,7 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <p><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0u8bQZPLYpgXu96xwbrI4NGFyj1lrWS9TXZQ3C_pJc-gpQrzm24Oo-Rg1nnZDPYx8r1HrcO9Yf" rel="me noopener">Book a 30-minute call</a> · <a href="mailto:adityasoni2002@gmail.com">adityasoni2002@gmail.com</a> · <a href="https://www.linkedin.com/in/adity4-soni" rel="me noopener">linkedin.com/in/adity4-soni</a> · <a href="https://github.com/adiyt4soni" rel="me noopener">github.com/adiyt4soni</a></p>
-    <p class="muted">Built with Claude Code and Codex from verified project records. Static site with no cookies; visits are counted anonymously. Last updated 2026-12-13.</p>
+    <p class="muted">Built with Claude Code and Codex from verified project records. Static site with no cookies; visits are counted anonymously. Last updated 2026-12-29.</p>
   </div>
 </footer>
 <script src="../static/filter.js?v=de0d7d7b" defer></script>
